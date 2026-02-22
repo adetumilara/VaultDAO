@@ -23,3 +23,6 @@ target
 .agent/
 .agents/
 issue.md
+contracts/vault/test_snapshots/
+config.bat
+node_modules
