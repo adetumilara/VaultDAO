@@ -37,3 +37,4 @@ backend/coverage/
 backend/*.log
 backend/logs/
 backend/.tsbuildinfo
+config.bat
